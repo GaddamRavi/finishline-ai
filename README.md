@@ -1,36 +1,59 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# FinishLine AI – AI-Powered Goal Planning Platform
+
+FinishLine AI is a productivity application designed to help users turn their goals into structured, actionable roadmaps using AI.
+
+## Features
+
+- AI-powered goal roadmap generation.
+- Task planning and progress tracking.
+- User progress persistence using Firebase Firestore.
+- Responsive application interface.
+
+## Technology Stack
+
+- **Frontend:** Next.js, React, JavaScript
+- **Styling:** Tailwind CSS
+- **AI Integration:** Google Gemini API
+- **Database:** Firebase Firestore
+- **Development:** Git and GitHub
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js
+- npm
+- Firebase project credentials
+- Google Gemini API key
+
+### Installation
+
+```bash
+git clone https://github.com/GaddamRavi/finishline-ai.git
+cd finishline-ai
+npm install
+```
+
+Configure the required environment variables using a `.env.local` file. Refer to the application's actual environment variable names and configuration.
+
+### Run locally
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The application source code is organized under `src/`, including application pages, reusable components, and supporting libraries.
 
-## Learn More
+## Contribution
 
-To learn more about Next.js, take a look at the following resources:
+Contributions, suggestions, and feedback are welcome. Please open an issue to discuss a proposed change before submitting a pull request.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Author
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Ravi Gaddam
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+GitHub: https://github.com/GaddamRavi
